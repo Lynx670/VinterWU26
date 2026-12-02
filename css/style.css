@@ -1,34 +1,99 @@
-#container{
-    display:grid;
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+div.container{
     height: 100vh;
-    grid-template-areas: header header header header;
+    display: grid;
+    column-gap: 10px;
+    grid-template-rows:  40px 100vh;
+    grid-template-columns: 40% 60%;
+    grid-template-areas:
+    "header header"
+    "aside article"
+    "empty empty"; 
+}
+.header {
+    display: flex;
+    grid-area: header;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 2em 2em;
+    color: white;
+
 
 }
 
-.left{
-    grid-area: left;
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1em;
+    margin: 0;
 }
 
-.middleleft{
-grid-area: middle-left;
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
 }
 
-.middleright{
-grid-area: middle-right;
+.nav-links a:hover {
+    color: #00bcd4;
 }
 
-.right{
-grid-area: right;
+article {
+    grid-area: article;
+    background-image: url('https://www.nextinsurance.com/wp-content/uploads/2023/05/dance-instructor-insurance_720x480.jpg.webp');
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 80px;
+    margin-top: 30px;
+    margin-right: 10px;
+    border: 5px solid #333;
 }
 
-aside{
+aside {
+    grid-area: aside;
+    background-color: #ffffff;
+    margin-top: 30px;
+    border-radius: 15px solid green;
+
 
 }
 
-main{
-
+empty {
+    grid-area: empty;
+    background-color: #ffffff;
 }
 
-footer{
 
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
